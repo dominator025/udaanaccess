@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-gray-900 transition-colors duration-300;
+  }
+  
+  .dark body {
+    @apply bg-darkBg text-darkText;
+  }
+}
+
+/* Custom focus ring for accessibility */
+*:focus-visible {
+  outline: 3px solid #F59E0B;
+  outline-offset: 2px;
+}
